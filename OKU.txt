@@ -1,0 +1,20 @@
+SCHEDULE I TURKCE YAMA - XBOX GAME PASS (PC)
+Desteklenen surum: 0.4.808.0
+GitHub: https://github.com/YusufOzturk00/schedule-i-turkce-yama
+(Guncellemeler, hata bildirimi ve en son surum icin bu adrese bak.)
+
+KURULUM
+1. Oyunu tamamen kapat.
+2. KUR.bat, KALDIR.bat ve yama_dosyalari klasorunu oyunun Content klasorune at
+   (icinde "Schedule I.exe" olan klasor, genelde C:\XboxGames\Schedule I\Content).
+3. KUR.bat dosyasina cift tikla.
+4. Oyunda Ayarlar > Dil > "Turkce" sec (Italiano gorunurse onu sec).
+
+KALDIRMA
+Ayni klasorden KALDIR.bat calistir. Yedek yoksa Xbox uygulamasindan oyunu Onar / Yeniden yukle.
+
+NOTLAR
+- Yama Italyanca dil yuvasini Turkce ile degistirir; Italyanca kullanilamaz.
+- Sadece oyunun dil tablolarini cevirir; sahneye/koda gomulu bazi metinler Ingilizce kalabilir.
+- Game Pass oyunu guncellerse yama silinir; KUR.bat surum uyusmazsa kurmaz. Yeni surum icin GitHub'a bak.
+- Harflerin yerinde kutucuk gorursen sorun yazi tipidir, ceviri degil.
