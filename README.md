@@ -8,7 +8,7 @@ Oyundaki yerelleştirme tablolarının (3000+ satır) tamamı çevrildi.
 ## Kurulum
 
 1. Oyunu tamamen kapat.
-2. Bu sayfada **Code > Download ZIP** (veya [Releases](../../releases) varsa oradan zip) ile indir ve zip'i aç.
+2. [**Releases**](../../releases/latest) sayfasından `Schedule-I-Turkce-Yama-GamePass-v1.zip` dosyasını indir ve zip'i aç.
 3. `KUR.bat`, `KALDIR.bat` ve `yama_dosyalari` klasörünü oyunun **Content** klasörüne at
    (içinde `Schedule I.exe` olan klasör; genelde `C:\XboxGames\Schedule I\Content`).
 4. `KUR.bat` dosyasına çift tıkla.
